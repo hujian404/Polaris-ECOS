@@ -25,7 +25,7 @@
 | 分支/标签 | 默认配置 | 已完成范围 |
 |---|---|---|
 | `main` / `v1.0.0-cacheless` | 无外部 SRAM 宏的无缓存 RV64 Polaris | 综合、布局布线、零 DRC/LVS、布线后 LEC、50 MHz 十三角 setup/hold、GDS 导出 |
-| [`sram-ip`](https://github.com/hujian404/Polaris-ECOS/tree/sram-ip) | 九个硬宏和两类软 1R1W 阵列的缓存候选 | 宏接口/有限门级程序、布局；**CTS 未闭合，无该配置最终 GDS** |
+| [`sram-ip`](https://github.com/hujian404/Polaris-ECOS/tree/sram-ip) | 九个硬宏和两类软 1R1W 阵列的缓存候选 | 宏接口/有限门级程序、布局、CTS 与合法化；布线阶段有界停止，无该配置最终布线 GDS |
 
 `main` 冻结的是已记录的验证结果；新的工具版本、不同机器或重新运行仍须重新检查，不能继承本仓库的通过结论。`sram-ip` 作为可继续开发的工作分支，不能替代已完成基线。
 
@@ -81,3 +81,7 @@ docs/           构建、验证边界、Issues 与维护规则
 本工作提交的 ECOS 问题见 [Issues 清单](docs/issues.md)：Installer 35、ECC 347/349/350/357。处理器来源和本仓库贡献边界也在配套课程论文中区分，论文介绍见 [docs/paper.md](docs/paper.md)。
 
 作者：胡健，hujian26e@ict.ac.cn。请保留上游来源与许可证；不要将未闭合分支描述为已完成 SRAM 芯片实现。
+
+## 最终报告与归档
+
+[课程实验报告（PDF）](report/课程实验报告.pdf) · [归档与服务器释放说明](docs/experiment-archive.md)。
