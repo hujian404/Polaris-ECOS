@@ -85,3 +85,7 @@ docs/           构建、验证边界、Issues 与维护规则
 本工作提交的 ECOS 问题见 [Issues 清单](docs/issues.md)：Installer 35、ECC 347/349/350/357。处理器来源和本仓库贡献边界也在配套课程论文中区分，论文介绍见 [docs/paper.md](docs/paper.md)。
 
 作者：胡健，hujian26e@ict.ac.cn。请保留上游来源与许可证；不要将未闭合分支描述为已完成 SRAM 芯片实现。
+
+## 最终报告与归档
+
+[课程实验报告（PDF）](report/课程实验报告.pdf) · [归档与服务器释放说明](docs/experiment-archive.md)。
